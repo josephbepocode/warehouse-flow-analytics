@@ -1,0 +1,215 @@
+{
+  "is_sample_data": true,
+  "as_of_date": "2026-12-24",
+  "kpis": {
+    "total_movements": 14,
+    "total_pallets": 193,
+    "inbound_pallets": 105,
+    "outbound_pallets": 88,
+    "total_units": 10640,
+    "overall_units_per_hour": 973.2,
+    "inventory_accuracy_pct": 99.89,
+    "active_risk_alerts": 7
+  },
+  "sku_turnover": [
+    {
+      "sku": "SKU-YOG-309",
+      "product_name": "Greek Yogurt 750g Case (Sample)",
+      "zone": "Chilled",
+      "units_shipped": 1020,
+      "avg_on_hand": 510.0,
+      "turnover_ratio": 2.0
+    },
+    {
+      "sku": "SKU-CRM-618",
+      "product_name": "Whipping Cream 1L Case (Sample)",
+      "zone": "Chilled",
+      "units_shipped": 540,
+      "avg_on_hand": 680.0,
+      "turnover_ratio": 0.79
+    },
+    {
+      "sku": "SKU-CHZ-204",
+      "product_name": "Aged Cheddar Block 10kg (Sample)",
+      "zone": "Chilled",
+      "units_shipped": 320,
+      "avg_on_hand": 800.0,
+      "turnover_ratio": 0.4
+    },
+    {
+      "sku": "SKU-FRZ-512",
+      "product_name": "Butter Unsalted 25kg (Sample)",
+      "zone": "Frozen",
+      "units_shipped": 440,
+      "avg_on_hand": 1280.0,
+      "turnover_ratio": 0.34
+    },
+    {
+      "sku": "SKU-DRY-101",
+      "product_name": "2% Milk 4L Case (Sample)",
+      "zone": "Chilled",
+      "units_shipped": 560,
+      "avg_on_hand": 1693.3,
+      "turnover_ratio": 0.33
+    },
+    {
+      "sku": "SKU-PKG-410",
+      "product_name": "Corrugated Shipper Box (Sample)",
+      "zone": "Dry",
+      "units_shipped": 1600,
+      "avg_on_hand": 5400.0,
+      "turnover_ratio": 0.3
+    },
+    {
+      "sku": "SKU-DRY-722",
+      "product_name": "Skim Milk Powder 20kg (Sample)",
+      "zone": "Dry",
+      "units_shipped": 520,
+      "avg_on_hand": 2100.0,
+      "turnover_ratio": 0.25
+    },
+    {
+      "sku": "SKU-FRZ-805",
+      "product_name": "Ice Cream Base Mix (Sample)",
+      "zone": "Frozen",
+      "units_shipped": 0,
+      "avg_on_hand": 1280.0,
+      "turnover_ratio": 0.0
+    }
+  ],
+  "dock_utilization": [
+    {
+      "dock_door": "DOCK-01",
+      "appointments": 3,
+      "pallets": 62,
+      "avg_turn_mins": 48.0,
+      "utilization_pct": 100.0
+    },
+    {
+      "dock_door": "DOCK-02",
+      "appointments": 2,
+      "pallets": 21,
+      "avg_turn_mins": 42.0,
+      "utilization_pct": 35.0
+    },
+    {
+      "dock_door": "DOCK-03",
+      "appointments": 2,
+      "pallets": 31,
+      "avg_turn_mins": 47.0,
+      "utilization_pct": 51.7
+    },
+    {
+      "dock_door": "DOCK-04",
+      "appointments": 3,
+      "pallets": 32,
+      "avg_turn_mins": 50.7,
+      "utilization_pct": 53.3
+    },
+    {
+      "dock_door": "DOCK-05",
+      "appointments": 2,
+      "pallets": 18,
+      "avg_turn_mins": 45.0,
+      "utilization_pct": 30.0
+    },
+    {
+      "dock_door": "DOCK-06",
+      "appointments": 2,
+      "pallets": 29,
+      "avg_turn_mins": 46.0,
+      "utilization_pct": 48.3
+    }
+  ],
+  "throughput_by_shift": [
+    {
+      "shift": "Day",
+      "movements": 9,
+      "units": 7060,
+      "pallets": 132,
+      "units_per_hour": 985.1,
+      "pallets_per_hour": 18.4
+    },
+    {
+      "shift": "Evening",
+      "movements": 4,
+      "units": 3040,
+      "pallets": 52,
+      "units_per_hour": 1013.3,
+      "pallets_per_hour": 17.3
+    },
+    {
+      "shift": "Night",
+      "movements": 1,
+      "units": 540,
+      "pallets": 9,
+      "units_per_hour": 704.3,
+      "pallets_per_hour": 11.7
+    }
+  ],
+  "risk_alerts": [
+    {
+      "record_id": "REC-004",
+      "sku": "SKU-YOG-309",
+      "product_name": "Greek Yogurt 750g Case (Sample)",
+      "zone": "Chilled",
+      "severity": "Critical",
+      "days_to_expiry": 5,
+      "reasons": "Expiring in 5 days (2026-12-29); Temp excursion: 5.1C > 4.0C limit; Count discrepancy: 6 units"
+    },
+    {
+      "record_id": "REC-014",
+      "sku": "SKU-FRZ-805",
+      "product_name": "Ice Cream Base Mix (Sample)",
+      "zone": "Frozen",
+      "severity": "Critical",
+      "days_to_expiry": 12,
+      "reasons": "Expiring in 12 days (2027-01-05); Temp excursion: -13.2C > -15.0C limit"
+    },
+    {
+      "record_id": "REC-009",
+      "sku": "SKU-CRM-618",
+      "product_name": "Whipping Cream 1L Case (Sample)",
+      "zone": "Chilled",
+      "severity": "High",
+      "days_to_expiry": 4,
+      "reasons": "Expiring in 4 days (2026-12-28); Count discrepancy: 4 units"
+    },
+    {
+      "record_id": "REC-013",
+      "sku": "SKU-YOG-309",
+      "product_name": "Greek Yogurt 750g Case (Sample)",
+      "zone": "Chilled",
+      "severity": "High",
+      "days_to_expiry": 5,
+      "reasons": "Expiring in 5 days (2026-12-29); Count discrepancy: 2 units"
+    },
+    {
+      "record_id": "REC-001",
+      "sku": "SKU-DRY-101",
+      "product_name": "2% Milk 4L Case (Sample)",
+      "zone": "Chilled",
+      "severity": "High",
+      "days_to_expiry": 6,
+      "reasons": "Expiring in 6 days (2026-12-30)"
+    },
+    {
+      "record_id": "REC-002",
+      "sku": "SKU-DRY-101",
+      "product_name": "2% Milk 4L Case (Sample)",
+      "zone": "Chilled",
+      "severity": "High",
+      "days_to_expiry": 6,
+      "reasons": "Expiring in 6 days (2026-12-30)"
+    },
+    {
+      "record_id": "REC-010",
+      "sku": "SKU-DRY-101",
+      "product_name": "2% Milk 4L Case (Sample)",
+      "zone": "Chilled",
+      "severity": "Medium",
+      "days_to_expiry": 10,
+      "reasons": "Expiring in 10 days (2027-01-03)"
+    }
+  ]
+}

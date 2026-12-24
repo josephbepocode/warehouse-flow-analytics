@@ -1,0 +1,15 @@
+record_id,date,shift,movement_type,dock_door,zone,sku,product_name,pallets,units,on_hand_units,pick_pack_mins,temp_c,max_temp_c,expiry_date,discrepancy_units
+REC-001,2026-12-20,Day,Inbound,DOCK-01,Chilled,SKU-DRY-101,2% Milk 4L Case (Sample),18,720,1800,45,3.2,4.0,2026-12-30,0
+REC-002,2026-12-20,Day,Outbound,DOCK-04,Chilled,SKU-DRY-101,2% Milk 4L Case (Sample),14,560,1240,62,3.4,4.0,2026-12-30,0
+REC-003,2026-12-20,Evening,Inbound,DOCK-02,Chilled,SKU-CHZ-204,Aged Cheddar Block 10kg (Sample),12,480,960,38,3.8,4.0,2027-01-25,0
+REC-004,2026-12-21,Day,Outbound,DOCK-05,Chilled,SKU-YOG-309,Greek Yogurt 750g Case (Sample),10,600,720,55,5.1,4.0,2026-12-29,6
+REC-005,2026-12-21,Day,Inbound,DOCK-01,Dry,SKU-PKG-410,Corrugated Shipper Box (Sample),24,2400,6200,50,19.0,25.0,2028-06-01,0
+REC-006,2026-12-21,Evening,Outbound,DOCK-06,Dry,SKU-PKG-410,Corrugated Shipper Box (Sample),16,1600,4600,48,19.2,25.0,2028-06-01,0
+REC-007,2026-12-22,Day,Inbound,DOCK-03,Frozen,SKU-FRZ-512,Butter Unsalted 25kg (Sample),15,600,1500,42,-18.5,-15.0,2027-04-15,0
+REC-008,2026-12-22,Evening,Outbound,DOCK-04,Frozen,SKU-FRZ-512,Butter Unsalted 25kg (Sample),11,440,1060,50,-17.8,-15.0,2027-04-15,0
+REC-009,2026-12-22,Night,Outbound,DOCK-02,Chilled,SKU-CRM-618,Whipping Cream 1L Case (Sample),9,540,680,46,3.5,4.0,2026-12-28,4
+REC-010,2026-12-23,Day,Inbound,DOCK-01,Chilled,SKU-DRY-101,2% Milk 4L Case (Sample),20,800,2040,49,3.1,4.0,2027-01-03,0
+REC-011,2026-12-23,Day,Outbound,DOCK-05,Chilled,SKU-CHZ-204,Aged Cheddar Block 10kg (Sample),8,320,640,35,3.7,4.0,2027-01-25,0
+REC-012,2026-12-23,Evening,Outbound,DOCK-06,Dry,SKU-DRY-722,Skim Milk Powder 20kg (Sample),13,520,2100,44,18.8,25.0,2027-08-30,0
+REC-013,2026-12-24,Day,Outbound,DOCK-04,Chilled,SKU-YOG-309,Greek Yogurt 750g Case (Sample),7,420,300,40,3.9,4.0,2026-12-29,2
+REC-014,2026-12-24,Day,Inbound,DOCK-03,Frozen,SKU-FRZ-805,Ice Cream Base Mix (Sample),16,640,1280,52,-13.2,-15.0,2027-01-05,0

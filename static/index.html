@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warehouse Flow Analytics | Operations &amp; Cold-Chain KPI Dashboard</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Warehouse Flow Analytics</h1>
+      <p class="subtitle">SKU Turnover, Dock Utilization, Pick-Pack Throughput &amp; Cold-Chain Expiry Alerts</p>
+    </div>
+    <div class="actions">
+      <span class="badge">SAMPLE DATA</span>
+      <a class="btn" href="/api/export?format=csv">Export CSV</a>
+      <a class="btn" href="/api/export?format=json">Export JSON</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="kpis" class="kpi-grid"></section>
+
+    <section class="grid-two">
+      <div class="card">
+        <h2>Dock Door Utilization</h2>
+        <div id="dock-bars" class="bars"></div>
+      </div>
+      <div class="card">
+        <h2>Pick-Pack Throughput by Shift</h2>
+        <table>
+          <thead><tr><th>Shift</th><th>Movements</th><th>Units</th><th>Units / Hr</th><th>Pallets / Hr</th></tr></thead>
+          <tbody id="shift-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Cold-Chain &amp; Expiry Risk Alerts</h2>
+      <table>
+        <thead><tr><th>Severity</th><th>SKU</th><th>Product</th><th>Zone</th><th>Alert Details</th></tr></thead>
+        <tbody id="alerts-body"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>SKU Turnover &amp; Velocity</h2>
+      <table>
+        <thead><tr><th>SKU</th><th>Product</th><th>Zone</th><th>Units Shipped</th><th>Avg On-Hand</th><th>Turnover Ratio</th></tr></thead>
+        <tbody id="sku-body"></tbody>
+      </table>
+    </section>
+  </main>
+  <script src="/app.js"><\/script>
+</body>
+</html>

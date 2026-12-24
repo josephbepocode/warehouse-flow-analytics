@@ -1,0 +1,22 @@
+Section,Metric_or_ID,Value_or_Detail,Notes
+KPI,total_movements,14,Sample Dataset
+KPI,total_pallets,193,Sample Dataset
+KPI,inbound_pallets,105,Sample Dataset
+KPI,outbound_pallets,88,Sample Dataset
+KPI,total_units,10640,Sample Dataset
+KPI,overall_units_per_hour,973.2,Sample Dataset
+KPI,inventory_accuracy_pct,99.89,Sample Dataset
+KPI,active_risk_alerts,7,Sample Dataset
+Dock Utilization,DOCK-01,100.0%,62 pallets / 3 appts / avg 48.0 min
+Dock Utilization,DOCK-02,35.0%,21 pallets / 2 appts / avg 42.0 min
+Dock Utilization,DOCK-03,51.7%,31 pallets / 2 appts / avg 47.0 min
+Dock Utilization,DOCK-04,53.3%,32 pallets / 3 appts / avg 50.7 min
+Dock Utilization,DOCK-05,30.0%,18 pallets / 2 appts / avg 45.0 min
+Dock Utilization,DOCK-06,48.3%,29 pallets / 2 appts / avg 46.0 min
+Risk Alert,SKU-YOG-309 (Critical),Expiring in 5 days (2026-12-29); Temp excursion: 5.1C > 4.0C limit; Count discrepancy: 6 units,Chilled
+Risk Alert,SKU-FRZ-805 (Critical),Expiring in 12 days (2027-01-05); Temp excursion: -13.2C > -15.0C limit,Frozen
+Risk Alert,SKU-CRM-618 (High),Expiring in 4 days (2026-12-28); Count discrepancy: 4 units,Chilled
+Risk Alert,SKU-YOG-309 (High),Expiring in 5 days (2026-12-29); Count discrepancy: 2 units,Chilled
+Risk Alert,SKU-DRY-101 (High),Expiring in 6 days (2026-12-30),Chilled
+Risk Alert,SKU-DRY-101 (High),Expiring in 6 days (2026-12-30),Chilled
+Risk Alert,SKU-DRY-101 (Medium),Expiring in 10 days (2027-01-03),Chilled
